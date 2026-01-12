@@ -1,0 +1,54 @@
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.kpi-card {
+  display: flex;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.kpi-bar {
+  width: 4px;
+  border-radius: 4px;
+  margin-right: 12px;
+}
+
+.kpi-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpi-icon {
+  font-size: 20px;
+}
+
+.kpi-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.kpi-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Dark mode support */
+[data-theme="dark"] .kpi-card {
+  background: #1f1f1f;
+}
+
+[data-theme="dark"] .kpi-label {
+  color: #aaa;
+}
+
+[data-theme="dark"] .kpi-value {
+  color: #fff;
+}
