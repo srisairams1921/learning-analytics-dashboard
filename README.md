@@ -58,7 +58,7 @@ learning-analytics-dashboard/
 ├── screenshots/
 │   ├── dashboard-light.png
 │   ├── dashboard-dark.png
-│   └── district-filter.png
+│   
 │
 ├── index.html
 ├── package.json
